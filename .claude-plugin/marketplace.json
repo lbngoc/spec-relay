@@ -1,0 +1,13 @@
+{
+  "name": "rex-spec-workflow",
+  "owner": { "name": "lbngoc" },
+  "metadata": { "description": "Spec-kit workflow across Claude Code sessions in Rex tabs" },
+  "plugins": [
+    {
+      "name": "rex-spec-workflow",
+      "source": "./",
+      "description": "Spec-kit workflow across Claude Code sessions: plan, implement in its own Rex tab, converge, close.",
+      "version": "0.1.0"
+    }
+  ]
+}
