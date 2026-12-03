@@ -37,7 +37,8 @@ Steps:
    - Missing ⇒ `git fetch origin <main> && git worktree add <dir> -b docs/NNN-close origin/<main>`, then
      `git -C <dir> branch --unset-upstream`.
 2. In `specs/NNN-*/spec.md` of that worktree:
-   - `**Status**:` → `Implemented (closed YYYY-MM-DD, see "Closing" at the end)` (in the spec's language).
+   - `**Status**:` → the project's closed status when its `CLAUDE.md` names one (e.g. `Done (YYYY-MM-DD)`), else
+     `Implemented (closed YYYY-MM-DD, see "Closing" at the end)` (in the spec's language).
    - Append a section `## Closing (YYYY-MM-DD)` (spec's language):
      - **Delivered** (merged into main): one line per PR — main work + review fixes; operational results if any.
      - **Not done, follow up after release** (does not block closing): table `Task | Work | When` from the remaining
