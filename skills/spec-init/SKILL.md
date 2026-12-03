@@ -24,7 +24,9 @@ side: settings, hooks and one pointer in `CLAUDE.md`. Report to the user in thei
    - worktree: `{"mode":"worktree","close":"pr","setup":[…]}`. `setup` = the shell commands a fresh worktree needs,
      run inside it with `SPEC_RELAY_MAIN` = the main checkout. Read the repo to propose them (lock file ⇒ `npm ci`;
      ignored files the app needs, e.g. `.env` ⇒ `cp "$SPEC_RELAY_MAIN/.env" .env`, or the project's own setup
-     script). Ask the user to confirm the list; never copy secrets the user did not name.
+     script). A fresh worktree has no dependencies yet: a project script that imports packages runs from the main
+     checkout (`node "$SPEC_RELAY_MAIN/scripts/setup.js"`, cwd stays the new worktree) or after the install command.
+     Ask the user to confirm the list; never copy secrets the user did not name.
    - inplace: `{"mode":"inplace"}`.
    - Other keys only when asked: `mainBranch`, `branchPrefix`, `models.implement`, `models.converge`.
 4. **Register the hooks** in `.specify/extensions.yml` (create the file with a top-level `hooks:` map if missing; keep

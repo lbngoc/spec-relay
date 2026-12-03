@@ -1,6 +1,6 @@
 {
   "name": "spec-relay",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Spec-kit workflow across Claude Code sessions: plan in one session, implement in its own Rex tab (reused after /clear), converge before merge, close and clean up.",
   "license": "MIT",
   "author": {
