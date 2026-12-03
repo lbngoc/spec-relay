@@ -11,7 +11,7 @@
       "name": "spec-relay",
       "source": "./",
       "description": "Spec-kit workflow across Claude Code sessions: plan, implement in its own Rex tab, converge, close.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "author": {
         "name": "lbngoc"
       }
