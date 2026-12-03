@@ -1,0 +1,18 @@
+{
+  "name": "spec-relay",
+  "version": "0.1.0",
+  "private": true,
+  "description": "CLI and skills of the Claude Code plugin spec-relay",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "spec-relay": "bin/spec-relay.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "format": "npx -y prettier@3 --check --print-width 120 \"**/*.{mjs,md,json}\""
+  },
+  "license": "MIT"
+}
